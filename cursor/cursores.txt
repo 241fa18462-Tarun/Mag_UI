@@ -1,0 +1,17 @@
+﻿AppStarting=waitS.ani
+Arrow=arrowS.cur
+Crosshair=crossS.cur
+Hand=linkS.cur
+Help=helpS.cur
+IBeam=beamS.cur
+No=noS.cur
+NWPen=penS.cur
+Person=personS.cur
+Pin=locationS.cur
+SizeAll=moveS.cur
+SizeNESW=D1sizeS.cur
+SizeNS=HsizeS.cur
+SizeNWSE=D2sizeS.cur
+SizeWE=VsizeS.cur
+UpArrow=upS.cur
+Wait=busyS.ani
