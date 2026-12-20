@@ -1,12 +1,13 @@
 # Mag_UI
 
-A collection of Windows desktop customization themes and environments (**FluidWin**, **WacOS**, and **AutumnDeck**).
+A collection of Windows desktop customization themes and environments (**FluidWin**, **WacOS**, **AutumnDeck**, and **PixelPerch**).
 
 ## 📥 Downloads
 - **[Open Releases Download Page (v1.0.0)](https://github.com/241fa18462-Tarun/Mag_UI/releases/tag/v1.0.0)**
 - **[Direct Download: FluidWin-1.4.0.zip](https://github.com/241fa18462-Tarun/Mag_UI/releases/download/v1.0.0/FluidWin-1.4.0.zip)**
 - **[Direct Download: WacOS-2026-11-29.zip](https://github.com/241fa18462-Tarun/Mag_UI/releases/download/v1.0.0/WacOS-2026-11-29.zip)**
 - **[Direct Download: AutumnDeck-Setup-2.2.2.exe](https://github.com)**
+- **[Direct Download: PixelPerch-Setup.exe](https://github.com)**
 
 ---
 
@@ -40,3 +41,14 @@ A collection of Windows desktop customization themes and environments (**FluidWi
 2. **Download & Install:** Download **AutumnDeck-Setup-2.2.2.exe** from the link above and run the standard Windows installer setup.
 3. **Customize Your Desktop:** Launch AutumnDeck to apply taskbar themes, top-bar docks, custom clock/visualizer widgets, and preset suites.
 4. **Performance Tip:** If you are on a low-end PC, disable heavy mouse-reactive or audio-reactive live wallpapers to keep Windows smooth.
+
+---
+
+## 🏝️ PixelPerch — Setup & Step-by-Step Guide
+- **🎥 Video Tutorial:** [Watch PixelPerch Setup Guide on YouTube](https://youtu.be/I5b2xBDa9BI)
+
+### Step-by-Step Rules:
+1. **System Requirement:** Make sure you are running **Windows 11** [0.1.131, 0.1.137].
+2. **Download & Install:** Download **PixelPerch-Setup.exe** from the link above and run the installer (if Windows SmartScreen appears, click **More info** → **Run anyway**) [0.1.131, 0.1.140, 0.1.141].
+3. **Enable the Glass Dock:** Right-click the PixelPerch tray icon near the clock, open **Settings**, and toggle on the **Glass Dock** under Taskbar settings [0.1.151, 0.1.152, 0.1.157].
+4. **Quick Shortcuts & Restore:** Press **Alt + Space** to open quick search, or right-click the dock/tray icon anytime to restore the standard Windows taskbar [0.1.131, 0.1.145, 0.1.159].
