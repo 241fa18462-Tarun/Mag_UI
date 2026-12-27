@@ -1,7 +1,3 @@
-git clone https://github.com "$env:TEMP\Mag_UI_update"
-cd "$env:TEMP\Mag_UI_update"
-
-@'
 # Mag_UI
 
 A collection of Windows desktop customization themes and environments (**FluidWin**, **WacOS**, **AutumnDeck**, **PixelPerch**, **BubuOS**, and **Drapeo**).
@@ -68,23 +64,14 @@ A collection of Windows desktop customization themes and environments (**FluidWi
 2. **Download & Install:** Download **BubuOS-Setup.exe** from the link above and run the installer (if Windows SmartScreen appears, click **More info** → **Run anyway**).
 3. **Customize Your Desktop:** Launch **BubuOS** to enable the top menu bar, bottom glass app dock, desktop clock/calendar/weather widgets, and slide-out Control Center.
 4. **Exit & Restore:** Close or exit BubuOS from the top menu bar or system tray to return straight to your standard Windows desktop.
-<img width="1920" height="1080" alt="screenshot" src="https://github.com/user-attachments/assets/d80ce6ab-b594-48ef-825c-3becb89ad158" />
 
 ---
 
 ## 🎨 Drapeo — Setup & Step-by-Step Guide
-- **🌐 Official Website:** [Drapeo Official Site](https://drapeo.kaizky.workers.dev/)
+- **🌐 Official Website:** [Drapeo Official Site](https://workers.dev)
 
 ### Step-by-Step Rules:
 1. **System Requirement:** Supports **Windows 10 & Windows 11**.
 2. **Download & Install:** Download **DrapeoSetup.exe** from the link above and run the installer (if Windows SmartScreen appears, click **More info** → **Run anyway**).
 3. **Pick One of 7 Looks:** Open **Settings (`Win + ,`)** to choose between **Material**, **Arcade**, **Windows 11**, **Neo**, **Nothing**, **Matte**, and **Liquid Glass**, and toggle parts like the **Top Bar**, **Dynamic Island**, **Full-Screen Kinetic Lyrics**, **Dock**, and **Start Menu**.
 4. **Useful Shortcuts & Restore:** Use **`Win + A`** (Dashboard), **`Win + C`** (Clock & Calendar), **`Win + T`** (Tasks & Focus Timer), **`Win + V`** (Clipboard), and **`Win + W`** (Wallpaper Picker); uninstall or exit anytime to restore the normal Windows taskbar.
-'@ | Set-Content -Path README.md -Encoding UTF8
-
-git add README.md
-git commit -m "Add BubuOS and DrapeoSetup.exe with official site and setup guide"
-git push origin main
-cd $HOME
-Remove-Item -Recurse -Force "$env:TEMP\Mag_UI_update"
-<img width="1920" height="1080" alt="screenshot" src="https://github.com/user-attachments/assets/1c5ba6f5-ca69-43a9-ac0b-ea6f4059559c" />
