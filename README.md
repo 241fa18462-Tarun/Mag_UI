@@ -64,6 +64,8 @@ A collection of Windows desktop customization themes and environments (**FluidWi
 2. **Download & Install:** Download **BubuOS-Setup.exe** from the link above and run the installer (if Windows SmartScreen appears, click **More info** → **Run anyway**).
 3. **Customize Your Desktop:** Launch **BubuOS** to enable the top menu bar, bottom glass app dock, desktop clock/calendar/weather widgets, and slide-out Control Center.
 4. **Exit & Restore:** Close or exit BubuOS from the top menu bar or system tray to return straight to your standard Windows desktop.
+ <img width="1920" height="1080" alt="screenshot" src="https://github.com/user-attachments/assets/aa43903b-5e21-4130-82f3-0ec71f14531b" />
+
 
 ---
 
